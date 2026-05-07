@@ -1,0 +1,14 @@
+# Ultralytics YOLOv8 for AI object detection
+ultralytics
+
+# OpenCV for real-time camera feed and image processing
+opencv-python
+
+# Array computations (locked to 1.26.4 for optimal PyTorch/Ultralytics compatibility)
+numpy==1.26.4
+
+# HTTP library for ThingSpeak API integration
+requests
+
+# Python Serial library for Arduino hardware communication
+pyserial
